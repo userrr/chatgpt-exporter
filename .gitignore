@@ -1,0 +1,17 @@
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.log
+*.tmp
+*.temp
+node_modules/
+package-lock.json
+yarn.lock
+*.zip
+*.crx
+*.pem
