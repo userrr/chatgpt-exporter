@@ -2,6 +2,8 @@
 
 A lightweight Chrome extension that exports ChatGPT conversations in plaintext USER/ASSISTANT format.
 
+**⚠️ Disclaimer:** This project is not affiliated with, endorsed by, or sponsored by OpenAI. This tool is provided for educational purposes only.
+
 **Keywords:** chatgpt, export, chrome-extension, openai, conversation-export, clipboard, chatgpt-export
 
 ## Features
